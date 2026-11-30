@@ -26,11 +26,14 @@
 
 <p>
   <a href="https://ifynx.com/fynxfamily/"><img alt="FynxFamily: your family's own private app. Family tree, news, family fund, album, map and council. iPhone, Android and web. Coming soon." src="./assets/product-fynxfamily.png" width="49%"></a>
-  <a href="https://ifynx.com/fynxpass/"><img alt="FynxPass: zero-knowledge password manager with Legacy Handover. iPhone, iPad and Mac. Coming soon." src="./assets/product-fynxpass.png" width="49%"></a>
+  <a href="https://ifynx.com/fynxpass/"><img alt="FynxPass: zero-knowledge password manager with Legacy Handover. iPhone, iPad and Mac. On the App Store." src="./assets/product-fynxpass.png" width="49%"></a>
 </p>
 <p>
-  <a href="https://ifynx.com/fynxtv/"><img alt="FynxTV: a calm player for the IPTV or M3U playlist you already have. A player only, no content. iPhone, iPad, Mac and Apple TV. Coming soon." src="./assets/product-fynxtv.png" width="49%"></a>
+  <a href="https://ifynx.com/fynxtv/"><img alt="FynxTV: a calm player for the IPTV or M3U playlist you already have. A player only, no content. iPhone, iPad, Mac, Apple TV and Android. On Huawei AppGallery." src="./assets/product-fynxtv.png" width="49%"></a>
   <a href="https://ifynx.com/fynxdocs/"><img alt="FynxDocs: PDF, scan or photo to editable Word with Arabic OCR and 36 languages, on device. On the App Store." src="./assets/product-fynxdocs.png" width="49%"></a>
+</p>
+<p>
+  Get the apps: <a href="https://apps.apple.com/app/id6837796055">FynxPass on the App Store</a> · <a href="https://appgallery.huawei.com/app/C119942839">FynxTV on Huawei AppGallery</a> · <a href="https://apps.apple.com/app/id6749619904">FynxDocs on the App Store</a>
 </p>
 
 ## Open source
