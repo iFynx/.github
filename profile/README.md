@@ -40,6 +40,30 @@
 
 <a href="https://github.com/iFynx/gulf-e-invoicing"><img alt="iFynx/gulf-e-invoicing: Saudi ZATCA Phase 2 (Fatoora) signing, XAdES and QR, plus UAE Peppol PINT AE invoices validated against the official Schematron. JavaScript, MIT." src="./assets/oss-gulf-e-invoicing.png" width="100%"></a>
 
+## Free tools by iFynx
+
+No sign-up, they run in the browser, in English and Arabic. A few of the most used:
+
+| Tool | English | العربية |
+|---|---|---|
+| End of service calculator (Saudi Arabia, UAE, Qatar, Kuwait) | [Open](https://ifynx.com/end-of-service-calculator-gulf/) | [افتح](https://ifynx.com/ar/end-of-service-calculator-gulf/) |
+| Qatar end of service calculator | [Open](https://ifynx.com/qatar-end-of-service-calculator/) | [افتح](https://ifynx.com/ar/qatar-end-of-service-calculator/) |
+| Is this finance company licensed? (SAMA, UAE, Kuwait, Qatar lists) | [Open](https://ifynx.com/saudi-licensed-finance-company-check/) | [افتح](https://ifynx.com/ar/saudi-licensed-finance-company-check/) |
+| Simplified tax invoice with a ZATCA-format QR | [Open](https://ifynx.com/free-simplified-tax-invoice-generator/) | [افتح](https://ifynx.com/ar/free-simplified-tax-invoice-generator/) |
+| VAT calculator (Saudi 15%, UAE 5%) | [Open](https://ifynx.com/vat-calculator/) | [افتح](https://ifynx.com/ar/vat-calculator/) |
+| Zakat calculator, nisab from the live gold rate | [Open](https://ifynx.com/zakat-calculator/) | [افتح](https://ifynx.com/ar/zakat-calculator/) |
+| IBAN checker, nothing is sent | [Open](https://ifynx.com/iban-checker/) | [افتح](https://ifynx.com/ar/iban-checker/) |
+| Qatar PDPPL obligation map for apps and websites | [Open](https://ifynx.com/qatar-pdppl-compliance-kit/) | [افتح](https://ifynx.com/ar/qatar-pdppl-compliance-kit/) |
+
+## Live data we keep up to date
+
+- [Gulf and Egypt data breach tracker](https://ifynx.com/blog/gulf-egypt-data-breach-tracker/) ([العربية](https://ifynx.com/ar/blog/gulf-egypt-data-breach-tracker/)): every reported hack and leak in the GCC, each with a named source and a status label.
+- [Weekly vulnerability bulletin](https://ifynx.com/gulf-vulnerability-bulletin/) ([العربية](https://ifynx.com/ar/gulf-vulnerability-bulletin/)): the week's patches that matter for Gulf companies.
+- Live gold price per gram: [Qatar](https://ifynx.com/gold-price-qatar/), [Saudi Arabia](https://ifynx.com/gold-price-saudi-arabia/), [UAE](https://ifynx.com/gold-price-uae/), [Kuwait](https://ifynx.com/gold-price-kuwait/).
+- [GCC VAT and e-invoicing dates dataset](https://github.com/iFynx/gulf-e-invoicing/tree/main/data) (JSON, MIT), compiled by iFynx.
+
+Live demos: [ZATCA Phase 2 invoice, built live](https://ifynx.com/zatca-e-invoicing-integration/) · [UAE PINT AE invoice, checked by the official rules](https://ifynx.com/uae-e-invoicing-integration/) · [iFynx Talent, Arab tech talent directory](https://ifynx.com/talent/)
+
 ## What we do
 
 <a href="https://ifynx.com/services/">
